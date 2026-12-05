@@ -1,0 +1,8 @@
+Reims Cup's - application
+
+1. Mettre TOUS ces fichiers (sans dossier intermediaire) sur un hebergement web en HTTPS (GitHub Pages, OVH, etc.).
+2. Ouvrir l'adresse sur le telephone.
+3. iPhone (Safari) : Partager > Sur l'ecran d'accueil. Android (Chrome) : menu > Installer l'application.
+
+L'application fonctionne ensuite hors connexion apres une premiere ouverture.
+Sans hebergement, on peut aussi ouvrir index.html directement dans un navigateur.
